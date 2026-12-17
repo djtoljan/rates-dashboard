@@ -1,15 +1,15 @@
 {
   "cbr": {
-    "USD": 83.7233,
-    "EUR": 89.8602,
-    "CNY": 12.4212,
-    "TRY": 1.6349
+    "USD": 83.2852,
+    "EUR": 89.1485,
+    "CNY": 12.3969,
+    "TRY": 1.6256
   },
   "xfee": {
     "CNH": 6.649906,
     "EUR": 0.913777275
   },
-  "updated": "2026-12-17T08:57:08Z",
+  "updated": "2026-12-17T15:42:42Z",
   "moex": {
     "USD": {
       "rate": 82.1911,
@@ -28,12 +28,12 @@
   },
   "cross_source": "exchangerate.fun",
   "twelvedata": {
-    "USD/RUB": 83.43778,
-    "EUR/RUB": 89.26312,
-    "CNY/RUB": 12.43818,
-    "EUR/USD": 1.06984
+    "USD/RUB": 83.50197,
+    "EUR/RUB": 89.35377,
+    "CNY/RUB": 12.42517,
+    "EUR/USD": 1.07001
   },
-  "td_updated": "2026-12-17T08:57:05Z",
+  "td_updated": "2026-12-17T15:42:40Z",
   "alerts": [
     "exchangerate.fun: DOWN"
   ]
