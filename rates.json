@@ -9,7 +9,7 @@
     "CNH": 6.649906,
     "EUR": 0.913777275
   },
-  "updated": "2026-12-22T23:53:23Z",
+  "updated": "2026-12-23T04:35:11Z",
   "moex": {
     "USD": {
       "rate": 82.1911,
@@ -28,12 +28,12 @@
   },
   "cross_source": "exchangerate.fun",
   "twelvedata": {
-    "USD/RUB": 82.65423,
-    "EUR/RUB": 88.47183,
-    "CNY/RUB": 12.32652,
-    "EUR/USD": 1.07025
+    "USD/RUB": 82.21606,
+    "EUR/RUB": 87.83386,
+    "CNY/RUB": 12.27459,
+    "EUR/USD": 1.06835
   },
-  "td_updated": "2026-12-22T23:53:22Z",
+  "td_updated": "2026-12-23T04:35:07Z",
   "alerts": [
     "exchangerate.fun: DOWN"
   ]
